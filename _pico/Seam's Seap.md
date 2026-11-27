@@ -1,5 +1,7 @@
 ---
 title: Seam's Seap
+created: 2026-11-27 14:38:25+0000
+updated: 2026-11-27 14:38:25+0000
 creator: Fennkit N. Foxxia
 description: "Based on DELTARUNE: Chapter 1 by Toby Fox"
 categories:

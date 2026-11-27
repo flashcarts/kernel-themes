@@ -1,5 +1,7 @@
 ---
 title: Moe Shop - Iterate
+created: 2026-11-27 14:38:25+0000
+updated: 2026-11-27 14:38:25+0000
 creator: ImbecileSoy
 description: "MoeShopIterate"
 categories:
