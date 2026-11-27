@@ -20,6 +20,9 @@ title: Home
 
 ### Site Status
 
+#### [11/27/2026]
+- Added new Pico-Launcher themes: Dspukeko, Moe Shop - Iterate, NSMB Theme, Seam's Seap.
+
 #### [11/8/2026 - 11/17/2026]
 - [11/8] Added new Pico-Launcher themes: Kissland, Petra Leyte
 - [11/17] Added new Pico-Lauuncher themes: Looping the Rooms, Risk of Rain 2
