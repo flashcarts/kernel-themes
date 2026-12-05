@@ -1,5 +1,7 @@
 ---
 title: The Theme That Rocks The Pico
+created: 2026-12-05 15:47:27+0000
+updated: 2026-12-05 15:47:27+0000
 creator: 360ad
 description: "Theme based on the Hatful of Hollow album cover."
 categories:

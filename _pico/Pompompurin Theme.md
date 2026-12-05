@@ -1,5 +1,7 @@
 ---
 title: Pompompurin Theme
+created: 2026-12-05 15:47:27+0000
+updated: 2026-12-05 15:47:27+0000
 creator: whim
 description: "An incredible Pompompurin theme"
 categories:
