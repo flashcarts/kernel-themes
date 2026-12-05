@@ -21,7 +21,7 @@ title: Home
 ### Site Status
 
 #### [12/5/2026]
-- Added new Pico-Launcher themes: Pico Paint 1.1, Pompompurin Theme, and The Theme That Rocks The Pico.
+- Added new Pico-Launcher themes: Pico Paint 1.1, Pompompurin Theme, Ocean Lofi, and The Theme That Rocks The Pico.
 
 #### [11/27/2026]
 - Added new Pico-Launcher themes: Dspukeko, Moe Shop - Iterate, NSMB Theme, Seam's Seap.
