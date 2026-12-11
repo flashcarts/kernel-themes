@@ -1,5 +1,7 @@
 ---
 title: Sonic 3 & Knuckles
+created: 2026-12-11 23:58:33+0000
+updated: 2026-12-11 23:58:33+0000
 creator: waffledee
 description: "a theme based on sonic 3. all credit goes to sonic team for the background assets and music."
 categories:

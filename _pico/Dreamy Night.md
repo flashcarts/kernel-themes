@@ -1,5 +1,7 @@
 ---
 title: Dreamy Night
+created: 2026-12-11 23:58:33+0000
+updated: 2026-12-11 23:58:33+0000
 creator: AddyCatz
 description: "A simple night sky with simple music, my personal theme"
 categories:

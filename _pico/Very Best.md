@@ -1,5 +1,7 @@
 ---
 title: Very Best
+created: 2026-12-11 23:58:33+0000
+updated: 2026-12-11 23:58:33+0000
 creator: AddyCatz
 description: "A simple Ash Ketchum based theme, with some good music"
 categories:
