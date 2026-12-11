@@ -21,6 +21,9 @@ title: Home
 ### Site Status
 
 #### [12/5/2026]
+- Added new Pico-Launcher themes: Dreamy Night, Sonic 3 & Knuckles, Very Best.
+
+#### [12/5/2026]
 - Added new Pico-Launcher themes: Pico Paint 1.1, Pompompurin Theme, Ocean Lofi, and The Theme That Rocks The Pico.
 
 #### [11/27/2026]
