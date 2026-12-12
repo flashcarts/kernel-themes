@@ -28,3 +28,6 @@ gem "webrick", "~> 1.9", ">= 1.9.1"
 
 # Logger will no longer be part of the default gems starting from Ruby 3.5.0. Add it explicitly.
 gem "logger", "~> 1.6", ">= 1.6.4"
+
+# BigDecimal is no longer a default gem starting with Ruby 3.4.
+gem "bigdecimal"
