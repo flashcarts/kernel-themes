@@ -54,3 +54,11 @@ body:
       placeholder: "Drag and drop your .zip or .7z file here, or paste a link to your file."
     validations:
       required: true
+      
+  - type: checkboxes
+    id: theme-confirmation
+    attributes:
+      label: Theme Usability
+      options:
+        - label: I confirm that I have tested my theme to make sure that all theme text is legible, and the theme functions correctly.
+          required: true
