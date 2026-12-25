@@ -20,6 +20,9 @@ title: Home
 
 ### Site Status
 
+#### [12/25/2026] - Merry Christmas!
+- Added new Pico-Launcher themes: Femme Soule, Field of Hopes and Dreams, Gone Fishin, Gone Fishin 2, Streetcat, and Trails in the Sky 2nd.
+
 #### [12/11/2026]
 - Added new Pico-Launcher themes: Dreamy Night, Sonic 3 & Knuckles, Very Best.
 
