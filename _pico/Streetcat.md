@@ -1,5 +1,7 @@
 ---
 title: Streetcat
+created: 2026-12-25 21:58:12+0000
+updated: 2026-12-25 21:58:12+0000
 creator: Funnyman8121
 description: "made this in 2 mins lel"
 categories:

@@ -1,5 +1,7 @@
 ---
 title: Trails in the Sky 2nd
+created: 2026-12-25 21:58:12+0000
+updated: 2026-12-25 21:58:12+0000
 creator: CorrinDeNohr
 description: "Trails in the Sky 2nd / SC Theme"
 categories:
