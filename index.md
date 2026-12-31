@@ -20,6 +20,9 @@ title: Home
 
 ### Site Status
 
+#### [12/31/2026] - Happy New Year!
+- Added new Pico-Launcher themes: Do You Remember the Rain, MOBBIN, SUBUWU, and why is miku like this.
+
 #### [12/25/2026] - Merry Christmas!
 - Added new Pico-Launcher themes: Femme Soule, Field of Hopes and Dreams, Gone Fishin, Gone Fishin 2, Streetcat, and Trails in the Sky 2nd.
 
